@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online CV</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffe4e9;
+    margin: 20px;
+}
+
+div{
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+h1{
+    text-align: center;
+    color: #2c3e50;
+}
+
+h2{
+    color: #1f4e79;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 3px;
+}
+
+p{
+    margin: 6px 0;
+}
+
+ul{
+    margin-left: 20px;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    padding: 8px 15px;
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #163a5c;
+}
+</style>
+
+<body>
+
+<div class="cv">
+
+<h1>Curriculum Vitae</h1>
+
+<div class="info">
+<p><b>Name:</b> Shatakshi S. Pande</p>
+<p><b>Email:</b> shatakshigpande@gmail.com</p>
+<p><b>Phone:</b> 7887480901</p>
+<p><b>Address:</b> Chhatrapati Sambhajinagar, India</p>
+</div>
+
+<h2>Career Objective</h2>
+<p>
+To obtain a responsible position where I can utilize my knowledge and skills 
+while contributing to the success of the organization.
+</p>
+
+<h2>Education</h2>
+<ul>
+<li>Bachelor of Engineering – Deogiri Institute of Engineering and Management Studies </li>
+<li>12th – Deogiri Junior College</li>
+<li>10th – Icon English School</li>
+</ul>
+
+<h2>Skills</h2>
+<ul>
+<li>HTML & Web Design</li>
+<li>C Programming</li>
+<li>Problem Solving</li>
+<li>Communication Skills</li>
+</ul>
+
+<h2>Projects</h2>
+<ul>
+<li>Skill Development Project </li>
+<li>Basic Calculator in C</li>
+<li>Survey and Data Analysis project</li>
+</ul>
+
+<h2>Hobbies</h2>
+<ul>
+<li>Reading</li>
+<li>Sports</li>
+<li>Traveling</li>
+<li>Listening music</li>
+</ul>
+
+<h2>Declaration</h2>
+<p>
+I hereby declare that the above information is true and correct to the best of my knowledge.
+</p>
+
+
+<div class="footer">
+Date: 12/03/2026 <br>
+Place: Chhatrapati Sambhajinagar
+</div>
+
+</div>
+
+<a href="formval.html">
+  <button>Fill Details</button>
+</a>
+
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CV Form</title>
+</head>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffe4e9;   /* baby pink */
+    margin: 20px;
+}
+
+form{
+    max-width: 400px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+h2{
+    text-align: center;
+    color: #1f4e79;
+}
+
+p{
+    margin: 10px 0;
+}
+
+</style>
+
+<body>
+
+<h2>Enter Your Details</h2>
+
+<form onsubmit="return validateForm()">
+
+<p>Name: <input type="text" id="name"></p>
+
+<p>Email: <input type="text" id="email"></p>
+
+<p>Phone: <input type="text" id="phone"></p>
+
+<p>Address: <input type="text" id="address"></p>
+
+<input type="submit" value="Submit">
+
+</form>
+
+<script>
+function validateForm()
+{
+  var name = document.getElementById("name").value;
+  var email = document.getElementById("email").value;
+  var phone = document.getElementById("phone").value;
+  var address = document.getElementById("address").value;
+
+  if(name == "")
+  {
+    alert("Name cannot be empty!");
+    return false;
+  }
+
+  var re = /^[A-Za-z ]+$/;
+  if(!re.test(name))
+  {
+    alert("Name must contain only letters!");
+    return false;
+  }
+
+  if(email == "")
+  {
+    alert("Email cannot be empty!");
+    return false;
+  }
+
+  re = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+  if(!re.test(email))
+  {
+    alert("Invalid email!");
+    return false;
+  }
+
+  if(phone == "" || phone.length != 10)
+  {
+    alert("Phone must be 10 digits!");
+    return false;
+  }
+
+  if(address == "")
+  {
+    alert("Address cannot be empty!");
+    return false;
+  }
+
+  alert("Form submitted successfully!");
+  return true;
+}
+</script>
+
+</body>
+</html>
+
+
